@@ -1,0 +1,15 @@
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.Properties.Resources.resources
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\1сечение.csproj.GenerateResource.cache
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\1сечение.csproj.CoreCompileInputs.cache
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.exe
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.pdb
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\сечение.exe.config
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\сечение.exe
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\сечение.pdb
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\NCalc.dll
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\1сечение.csproj.AssemblyReference.cache
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\1сечение.csproj.CopyComplete
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\OxyPlot.dll
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\OxyPlot.WindowsForms.dll
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\OxyPlot.xml
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\OxyPlot.WindowsForms.xml

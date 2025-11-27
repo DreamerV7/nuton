@@ -1,0 +1,9 @@
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.csproj.AssemblyReference.cache
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.Properties.Resources.resources
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.csproj.GenerateResource.cache
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.csproj.CoreCompileInputs.cache
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\сечение.exe.config
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\сечение.exe
+C:\Users\Дмитрий\source\repos\сечение\сечение\bin\Debug\сечение.pdb
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.exe
+C:\Users\Дмитрий\source\repos\сечение\сечение\obj\Debug\сечение.pdb
